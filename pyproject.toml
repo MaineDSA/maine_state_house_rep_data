@@ -48,7 +48,7 @@ test = [
     "pytest>=9.2",
     "pytest-recording>=0.15.0",
     "pytest-urllib3>=0.2",
-    "pytest-xdist>=3.8.0",
+    "pytest-xdist>=3.9.0",
 ]
 types = [
     "ty~=0.0.112",
